@@ -1,0 +1,16 @@
+{
+  "geode": "6.1.0",
+  "gd": { "win": "2.2091", "android": "2.2091" },
+  "version": "v1.0.0",
+  "id": "dev.ritmo4",
+  "name": "Ritmo 4",
+  "developer": "dev",
+  "description": "Notas caindo em 4 pistas, a partir dos seus cliques",
+  "settings": {
+    "record": { "type": "bool", "name": "Gravar de novo", "default": false },
+    "lane-1": { "type": "keybind", "name": "Pista 1", "default": "D" },
+    "lane-2": { "type": "keybind", "name": "Pista 2", "default": "F" },
+    "lane-3": { "type": "keybind", "name": "Pista 3", "default": "J" },
+    "lane-4": { "type": "keybind", "name": "Pista 4", "default": "K" }
+  }
+}
