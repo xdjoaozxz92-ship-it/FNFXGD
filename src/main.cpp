@@ -18,8 +18,8 @@ class $modify(RitmoLayer, PlayLayer) {
         std::string key;
     };
 
-    bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
-        if (!PlayLayer::init(level, useReplay, dontCreateObjects)) return false;
+    bool init(GJGameLevel* level, bool dontCreateObjects) {
+        if (!PlayLayer::init(level, dontCreateObjects)) return false;
         auto f = m_fields.self();
         f->key = fmt::format("chart-{}-{}", level->m_levelID.value(), std::string(level->m_levelName));
         f->notes = Mod::get()->getSavedValue<std::vector<double>>(f->key);
@@ -129,3 +129,5 @@ $on_mod(Loaded) {
                 pl->handleButton(down, 1, true);
                 s_lane = -1;
             });
+    }
+}
